@@ -1,0 +1,1803 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SKOOP — E-Koperasi SMA Negeri 1 Siau Barat. Layanan belanja perlengkapan sekolah dan pengelolaan koperasi SMA Negeri 1 Siau Barat.">
+  <title>Masuk ke SKOOP — E-Koperasi SMA Negeri 1 Siau Barat</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ==================================================================
+       HALAMAN UNIFIED LOGIN (#login) — IDENTITAS VISUAL "SKOOP"
+       ================================================================== -->
+  <section id="view-login" class="skoop-auth" aria-label="Halaman Masuk SKOOP">
+    <!-- Latar Belakang SVG: Pita Merah-Putih, Siluet Gedung Sekolah & Buku -->
+    <div class="skoop-auth-bg" aria-hidden="true">
+      <!-- Pita Melengkung Kiri Atas + Siluet Daun Lembut -->
+      <svg class="skoop-bg-top-left" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="ribbonRedA" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#9E1015"/>
+            <stop offset="65%" stop-color="#C4161C"/>
+            <stop offset="100%" stop-color="#DC2626"/>
+          </linearGradient>
+          <linearGradient id="ribbonSoftA" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#FDE8E8" stop-opacity="0.95"/>
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path d="M0 0 H310 C225 68 125 96 64 176 C28 224 14 275 0 326 Z" fill="url(#ribbonSoftA)"/>
+        <path d="M0 0 H244 C174 52 94 74 42 146 C18 179 7 215 0 250 Z" fill="url(#ribbonRedA)"/>
+        <path d="M0 0 H156 C108 42 62 72 22 128 C10 144 4 162 0 182 Z" fill="#9E1015" opacity="0.58"/>
+        <path d="M214 0 C148 48 80 74 28 144 C12 166 4 190 0 214" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.92"/>
+        <!-- Siluet daun merah muda halus di sisi kiri -->
+        <g fill="#C4161C" opacity="0.22">
+          <path d="M-10 318 C24 300 54 312 72 332 C42 338 14 340 -10 330 Z"/>
+          <path d="M-8 346 C26 336 62 346 86 368 C52 374 18 372 -8 360 Z"/>
+          <path d="M18 378 C46 372 78 380 96 398 C66 404 38 400 18 388 Z"/>
+        </g>
+      </svg>
+
+      <!-- Siluet Lembut Gedung Sekolah Bernuansa Merah-Putih Pudar di Kanan Atas -->
+      <svg class="skoop-bg-school" viewBox="0 0 600 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="schoolFadeMask" x1="0" y1="0" x2="1" y2="0.18">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+            <stop offset="32%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
+          </linearGradient>
+          <linearGradient id="schoolBottomFade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+            <stop offset="76%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+          </linearGradient>
+          <mask id="schoolSoftMask">
+            <rect width="600" height="380" fill="url(#schoolFadeMask)"/>
+            <rect width="600" height="380" fill="url(#schoolBottomFade)" style="mix-blend-mode: multiply;"/>
+          </mask>
+        </defs>
+        <g mask="url(#schoolSoftMask)" opacity="0.34">
+          <!-- Atap miring bangunan SMA -->
+          <polygon points="150,118 600,16 600,66 176,144" fill="#C4161C"/>
+          <polygon points="166,136 600,48 600,68 180,148" fill="#9E1015" opacity="0.72"/>
+          <!-- Fasad gedung 2 lantai -->
+          <polygon points="184,146 600,68 600,330 184,330" fill="#FDE8E8"/>
+          <polygon points="184,146 600,68 600,90 184,162" fill="#F8B4B4" opacity="0.55"/>
+          <!-- Balok lantai 2 -->
+          <polygon points="184,228 600,174 600,192 184,242" fill="#E5A5A5" opacity="0.65"/>
+          <!-- Pilar vertikal -->
+          <rect x="218" y="140" width="14" height="190" fill="#FFFFFF" opacity="0.72"/>
+          <rect x="304" y="122" width="15" height="208" fill="#FFFFFF" opacity="0.76"/>
+          <rect x="394" y="104" width="16" height="226" fill="#FFFFFF" opacity="0.8"/>
+          <rect x="490" y="84" width="18" height="246" fill="#FFFFFF" opacity="0.84"/>
+          <!-- Jendela lantai 2 -->
+          <polygon points="240,162 296,151 296,204 240,212" fill="#A1A1AA" opacity="0.52"/>
+          <polygon points="326,145 386,134 386,191 326,200" fill="#A1A1AA" opacity="0.55"/>
+          <polygon points="418,128 482,115 482,178 418,187" fill="#A1A1AA" opacity="0.58"/>
+          <polygon points="516,108 584,94 584,164 516,174" fill="#A1A1AA" opacity="0.6"/>
+          <!-- Jendela lantai 1 -->
+          <polygon points="240,244 296,236 296,292 240,298" fill="#A1A1AA" opacity="0.48"/>
+          <polygon points="326,233 386,224 386,284 326,290" fill="#A1A1AA" opacity="0.5"/>
+          <polygon points="418,220 482,210 482,276 418,283" fill="#A1A1AA" opacity="0.52"/>
+          <polygon points="516,206 584,196 584,268 516,275" fill="#A1A1AA" opacity="0.55"/>
+          <!-- Aksen pita merah di sisi kanan bawah bangunan -->
+          <path d="M510 318 C545 304 576 306 600 314 V344 C570 338 540 340 510 348 Z" fill="#C4161C" opacity="0.72"/>
+        </g>
+      </svg>
+
+      <!-- Pita Gelombang Bawah + Watermark Buku Terbuka -->
+      <svg class="skoop-bg-bottom" viewBox="0 0 1440 200" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 95 C260 40 540 165 880 120 C1140 86 1300 42 1440 62 V200 H0 Z" fill="#FDE8E8" opacity="0.9"/>
+        <path d="M0 116 C280 96 510 185 830 168 C1080 155 1290 105 1440 122 V200 H0 Z" fill="#C4161C"/>
+        <path d="M0 142 C240 132 450 198 760 188 C1030 179 1240 140 1440 158 V200 H0 Z" fill="#9E1015" opacity="0.72"/>
+        <!-- Watermark buku terbuka di kanan bawah -->
+        <g transform="translate(1150, 62) rotate(-14)" opacity="0.24" stroke="#C4161C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 24 C56 14 88 22 108 38 V126 C86 110 54 104 22 114 Z" fill="#FFFFFF"/>
+          <path d="M194 24 C160 14 128 22 108 38 V126 C130 110 162 104 194 114 Z" fill="#FFFFFF"/>
+          <line x1="42" y1="54" x2="86" y2="62"/>
+          <line x1="42" y1="74" x2="86" y2="82"/>
+          <line x1="174" y1="54" x2="130" y2="62"/>
+          <line x1="174" y1="74" x2="130" y2="82"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Konten Utama Login Terpusat -->
+    <div class="skoop-auth-inner">
+      <!-- Brand Header SKOOP + SMA Negeri 1 Siau Barat + Tagline -->
+      <header class="skoop-brand-hero">
+        <div class="skoop-logo-lockup">
+          <!-- Custom Inline SVG Logo SKOOP (Tas Belanja Merah + Buku Terbuka Putih + Swoosh + Wordmark Bold Italic) -->
+          <svg class="skoop-hero-svg" viewBox="0 0 320 218" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo SKOOP">
+            <!-- Bintang 4-sisi halus aksen -->
+            <path d="M222 16 L225 25 L234 28 L225 31 L222 40 L219 31 L210 28 L219 25 Z" fill="#C4161C"/>
+            <path d="M36 126 L38 132 L44 134 L38 136 L36 142 L34 136 L28 134 L34 132 Z" fill="#C4161C" opacity="0.88"/>
+
+            <!-- Gagang Tas Belanja -->
+            <path d="M135 50 C135 28 146 18 160 18 C174 18 185 28 185 50" stroke="#C4161C" stroke-width="9" stroke-linecap="round"/>
+
+            <!-- Badan Tas Belanja Merah #C4161C -->
+            <path d="M116 48 H204 C210 48 214 52 215 58 L223 114 C224 123 217 130 208 130 H112 C103 130 96 123 97 114 L105 58 C106 52 110 48 116 48 Z" fill="#C4161C"/>
+
+            <!-- Lubang mata itik gagang -->
+            <circle cx="136" cy="58" r="3.2" fill="#FFFFFF" opacity="0.85"/>
+            <circle cx="184" cy="58" r="3.2" fill="#FFFFFF" opacity="0.85"/>
+
+            <!-- Buku Terbuka Putih di dalam Tas -->
+            <g stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M126 74 C140 71 151 75 160 83 V114 C150 107 138 105 126 107 Z" fill="#FFFFFF"/>
+              <path d="M194 74 C180 71 169 75 160 83 V114 C170 107 182 105 194 107 Z" fill="#FFFFFF"/>
+              <path d="M123 79 V111 C137 109 149 111 160 118 C171 111 183 109 197 111 V79" stroke="#FFFFFF" stroke-width="2.6" fill="none"/>
+              <!-- Garis halaman halus merah di dalam buku putih -->
+              <line x1="133" y1="84" x2="152" y2="88" stroke="#C4161C" stroke-width="2.1"/>
+              <line x1="133" y1="92" x2="152" y2="96" stroke="#C4161C" stroke-width="2.1"/>
+              <line x1="133" y1="100" x2="148" y2="103" stroke="#C4161C" stroke-width="2.1"/>
+              <line x1="187" y1="84" x2="168" y2="88" stroke="#C4161C" stroke-width="2.1"/>
+              <line x1="187" y1="92" x2="168" y2="96" stroke="#C4161C" stroke-width="2.1"/>
+              <line x1="187" y1="100" x2="172" y2="103" stroke="#C4161C" stroke-width="2.1"/>
+            </g>
+
+            <!-- Garis Lengkung Swoosh Dinamis Melingkari Tas -->
+            <path d="M98 99 C76 112 80 128 118 122 C158 115 206 86 226 76 C244 68 242 84 224 98" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" fill="none"/>
+            <path d="M98 99 C76 112 80 128 118 122 C158 115 206 86 226 76 C244 68 242 84 224 98" stroke="#C4161C" stroke-width="5.2" stroke-linecap="round" fill="none"/>
+
+            <!-- Wordmark Bold Italic SKOOP -->
+            <text
+              x="160"
+              y="191"
+              text-anchor="middle"
+              fill="#C4161C"
+              font-family="Open Sans, Roboto, Arial, sans-serif"
+              font-size="54"
+              font-weight="800"
+              font-style="italic"
+              letter-spacing="-1.5"
+            >SKOOP</text>
+
+            <!-- Garis Lengkung Swoosh Halus di Bawah Wordmark -->
+            <path d="M58 212 C116 196 184 196 264 205 C212 204 134 205 58 212 Z" fill="#C4161C"/>
+          </svg>
+        </div>
+
+        <div class="skoop-school-line">SMA Negeri 1 Siau Barat</div>
+        <p class="skoop-tagline">Belanja mudah, dukung kebutuhan belajar.</p>
+      </header>
+
+      <!-- Kartu Putih Mengambang (UNIFIED LOGIN — TANPA TAB ROLE) -->
+      <div class="skoop-login-card">
+        <h1 class="skoop-card-title">Masuk ke SKOOP</h1>
+
+        <div class="notice-box notice-success" id="loginRegSuccessBanner" hidden>
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true" style="margin-top: 1px;">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+          <span id="loginRegSuccessText">Akun berhasil didaftarkan. Silakan klik Masuk.</span>
+        </div>
+
+        <div class="notice-box notice-danger" id="unifiedLoginAlert" role="alert" hidden>
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true" style="margin-top: 1px;">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" x2="12" y1="8" y2="12"/>
+            <line x1="12" x2="12.01" y1="16" y2="16"/>
+          </svg>
+          <span id="unifiedLoginAlertText">Email atau password tidak sesuai.</span>
+        </div>
+
+        <form id="unifiedLoginForm" novalidate>
+          <div class="skoop-field">
+            <label for="loginEmail" class="sr-only">Email</label>
+            <div class="skoop-input-wrap">
+              <span class="skoop-input-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+              </span>
+              <input
+                type="email"
+                id="loginEmail"
+                class="skoop-input"
+                placeholder="Email"
+                autocomplete="email"
+              >
+            </div>
+            <span class="field-error" id="errLoginEmail">Masukkan alamat email yang valid.</span>
+          </div>
+
+          <div class="skoop-field">
+            <label for="loginPassword" class="sr-only">Password</label>
+            <div class="skoop-input-wrap">
+              <span class="skoop-input-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                </svg>
+              </span>
+              <input
+                type="password"
+                id="loginPassword"
+                class="skoop-input skoop-input-pass"
+                placeholder="Password"
+                autocomplete="current-password"
+              >
+              <button
+                type="button"
+                class="skoop-eye-btn"
+                data-toggle-pass="loginPassword"
+                aria-label="Tampilkan atau sembunyikan kata sandi"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </button>
+            </div>
+            <span class="field-error" id="errLoginPassword">Password wajib diisi.</span>
+          </div>
+
+          <button type="submit" class="skoop-submit-btn">Masuk</button>
+        </form>
+
+        <div class="skoop-divider"><span>Belum punya akun?</span></div>
+
+        <div class="skoop-register-row">
+          <button type="button" class="skoop-register-link" id="btnOpenRegisterModal">Daftar Akun</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       SHELL MARKETPLACE PEMBELI (#buyerAppShell — KHUSUS ROLE PEMBELI)
+       ================================================================== -->
+  <div id="buyerAppShell" class="app-shell" hidden>
+    <!-- Sticky Header Putih SKOOP -->
+    <header class="mp-header">
+      <div class="container mp-header-inner">
+        <a href="#beranda" class="mp-brand" data-go="beranda" aria-label="Beranda SKOOP">
+          <svg class="skoop-mini-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M17 15 C17 9 20 6 24 6 C28 6 31 9 31 15" stroke="#C4161C" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M11 14 H37 C39 14 40 15 40.5 17 L43 38 C43.4 41 41 43 38 43 H10 C7 43 4.6 41 5 38 L7.5 17 C8 15 9 14 11 14 Z" fill="#C4161C"/>
+            <path d="M14 23 C18 22 21 23 24 26 V36 C21 34 18 33 14 34 Z" fill="#FFFFFF"/>
+            <path d="M34 23 C30 22 27 23 24 26 V36 C27 34 30 33 34 34 Z" fill="#FFFFFF"/>
+            <path d="M8 31 C4 35 6 39 15 37 C25 35 35 27 42 23" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M8 31 C4 35 6 39 15 37 C25 35 35 27 42 23" stroke="#C4161C" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+          <span class="mp-brand-text">
+            <span class="mp-brand-wordmark">SKOOP</span>
+            <span class="mp-brand-sub">SMA Negeri 1 Siau Barat</span>
+          </span>
+        </a>
+
+        <!-- Search Bar Utama Lebar -->
+        <form class="mp-search-form" id="headerSearchForm" role="search">
+          <label for="headerSearchInput" class="sr-only">Cari perlengkapan sekolah di SKOOP</label>
+          <input
+            type="search"
+            id="headerSearchInput"
+            class="mp-search-input"
+            placeholder="Cari buku tulis, pulpen, pensil 2B, atau map..."
+            autocomplete="off"
+          >
+          <button type="button" id="headerSearchClear" class="mp-search-clear" aria-label="Hapus pencarian" hidden>
+            <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18 6 6 18"/>
+              <path d="m6 6 12 12"/>
+            </svg>
+          </button>
+          <button type="submit" class="mp-search-submit" aria-label="Cari di katalog">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <path d="m21 21-4.3-4.3"/>
+            </svg>
+          </button>
+        </form>
+
+        <!-- Aksi Header & Profil Pembeli -->
+        <div class="mp-header-right">
+          <div class="mp-header-actions">
+            <button type="button" class="header-nav-btn" data-nav="katalog" data-go="katalog">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <rect width="7" height="7" x="3" y="3" rx="1"/>
+                <rect width="7" height="7" x="14" y="3" rx="1"/>
+                <rect width="7" height="7" x="14" y="14" rx="1"/>
+                <rect width="7" height="7" x="3" y="14" rx="1"/>
+              </svg>
+              <span>Katalog</span>
+            </button>
+
+            <button type="button" class="header-nav-btn" data-nav="keranjang" data-go="keranjang" aria-label="Keranjang Belanja">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="8" cy="21" r="1"/>
+                <circle cx="19" cy="21" r="1"/>
+                <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+              </svg>
+              <span>Keranjang</span>
+              <span class="cart-count-pill is-zero" id="headerCartBadge">0</span>
+            </button>
+
+            <button type="button" class="header-nav-btn" data-nav="riwayat" data-go="riwayat">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+                <rect width="8" height="4" x="8" y="2" rx="1" ry="1"/>
+              </svg>
+              <span>Pesanan Saya</span>
+              <span class="cart-count-pill" id="headerOrderBadge" hidden>0</span>
+            </button>
+
+            <span class="header-divider" aria-hidden="true"></span>
+          </div>
+
+          <div class="account-menu" id="buyerAccountMenu">
+            <button
+              type="button"
+              class="account-menu-trigger"
+              id="buyerAccountTrigger"
+              data-toggle-dropdown="buyerAccountDropdown"
+              aria-haspopup="menu"
+              aria-expanded="false"
+              aria-label="Menu akun pembeli"
+            >
+              <span class="account-avatar" id="headerProfileAvatar" aria-hidden="true">NP</span>
+              <span class="account-meta">
+                <span class="account-name" id="headerProfileName">Nadia Pratama</span>
+                <span class="account-sub" id="headerProfileClass">Kelas XI-1</span>
+              </span>
+              <span class="account-more-icon" aria-hidden="true">
+                <svg class="icon icon-sm" viewBox="0 0 24 24">
+                  <circle cx="12" cy="5" r="1.2" fill="currentColor" stroke="none"/>
+                  <circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/>
+                  <circle cx="12" cy="19" r="1.2" fill="currentColor" stroke="none"/>
+                </svg>
+              </span>
+            </button>
+
+            <div class="account-dropdown" id="buyerAccountDropdown" role="menu" hidden>
+              <div class="account-dd-card">
+                <span class="account-avatar account-avatar-md" id="buyerDdAvatar" aria-hidden="true">NP</span>
+                <div class="account-dd-info">
+                  <div class="account-dd-name" id="buyerDdName">Nadia Pratama</div>
+                  <span class="account-dd-badge" id="buyerDdBadge">Siswa • Kelas XI-1</span>
+                  <div class="account-dd-email" id="buyerDdEmail">siswa@sman1siaubarat.sch.id</div>
+                </div>
+              </div>
+              <div class="account-dd-list">
+                <button type="button" class="account-dd-item" role="menuitem" data-open-profile="pembeli">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+                    <circle cx="12" cy="7" r="4"/>
+                  </svg>
+                  <span>Profil Saya</span>
+                </button>
+                <button type="button" class="account-dd-item" role="menuitem" data-go="riwayat">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+                    <rect width="8" height="4" x="8" y="2" rx="1" ry="1"/>
+                  </svg>
+                  <span>Pesanan Saya</span>
+                </button>
+                <div class="account-dd-sep" role="separator"></div>
+                <button type="button" class="account-dd-item account-dd-danger" role="menuitem" data-action="logout">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+                    <polyline points="16 17 21 12 16 7"/>
+                    <line x1="21" x2="9" y1="12" y2="12"/>
+                  </svg>
+                  <span>Keluar</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <div class="container">
+        <!-- TAMPILAN 1: BERANDA (#beranda) -->
+        <section id="view-beranda" class="buyer-view">
+          <div class="mp-banner">
+            <div>
+              <div class="mp-banner-tag">SKOOP · E-Koperasi SMA Negeri 1 Siau Barat</div>
+              <h1>Belanja mudah, dukung kebutuhan belajar.</h1>
+              <p>Telusuri alat tulis, buku, atribut sekolah, dan seragam dengan ketersediaan stok real-time, lalu ambil pesanan di ruang koperasi saat jam istirahat.</p>
+              <div class="mp-banner-actions">
+                <button type="button" class="btn btn-banner-white" data-go="katalog">Belanja di Katalog</button>
+                <button type="button" class="btn btn-banner-ghost" data-go="riwayat">Pantau Pesanan Saya</button>
+              </div>
+            </div>
+
+            <div class="mp-banner-card">
+              <div class="mp-banner-card-head">
+                <span>Informasi Layanan</span>
+                <span class="tabular" id="bannerSkuCount">16 Produk</span>
+              </div>
+              <div class="mp-banner-stats">
+                <div class="mp-banner-stat">
+                  <span>Jam Operasional</span>
+                  <strong class="tabular">07.30 – 13.00 WITA</strong>
+                </div>
+                <div class="mp-banner-stat">
+                  <span>Hari Layanan</span>
+                  <strong>Senin – Jumat</strong>
+                </div>
+                <div class="mp-banner-stat">
+                  <span>Sesi Pengambilan</span>
+                  <strong>Istirahat 1, 2 &amp; Pulang</strong>
+                </div>
+                <div class="mp-banner-stat">
+                  <span>Biaya Layanan</span>
+                  <strong class="tabular">Rp0 (Gratis)</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mp-category-strip">
+            <div class="mp-section-head" style="margin-bottom: 12px;">
+              <h2 class="mp-section-title">Kategori Pilihan</h2>
+              <button type="button" class="link-red" data-go="katalog">
+                <span>Lihat Semua</span>
+                <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+            <div class="mp-category-grid" id="homeCategoryGrid"></div>
+          </div>
+
+          <div class="mp-section">
+            <div class="mp-section-head">
+              <h2 class="mp-section-title">Semua Perlengkapan Sekolah</h2>
+              <div class="filter-chips" id="homeQuickFilterTabs"></div>
+            </div>
+            <div class="products-grid" id="homeAllProductsGrid"></div>
+          </div>
+        </section>
+
+        <!-- TAMPILAN 2: KATALOG PRODUK (#katalog) -->
+        <section id="view-katalog" class="buyer-view" hidden>
+          <div class="page-title-bar">
+            <div class="page-title-lead">
+              <button type="button" class="page-back-btn" data-go-back="beranda" aria-label="Kembali">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m12 19-7-7 7-7"/>
+                  <path d="M19 12H5"/>
+                </svg>
+              </button>
+              <div>
+                <h1>Katalog Produk SKOOP</h1>
+                <p>Temukan perlengkapan sekolah dengan ketersediaan stok dan harga koperasi terbaru.</p>
+              </div>
+            </div>
+            <span class="catalog-result-text" id="catalogMeta">Menampilkan 16 dari 16 produk</span>
+          </div>
+
+          <div class="active-query-banner" id="activeQueryBanner" hidden>
+            <span>Hasil pencarian untuk: <strong id="activeQueryLabel"></strong></span>
+            <button type="button" class="btn btn-outline btn-sm" id="btnClearQueryBanner">Hapus Pencarian</button>
+          </div>
+
+          <div class="catalog-bar">
+            <div class="filter-chips" id="categoryFilterGroup" role="group" aria-label="Filter kategori"></div>
+            <div class="catalog-sort-box">
+              <label for="sortSelect" style="font-size: 12.5px; color: var(--ink-muted);">Urutkan:</label>
+              <select id="sortSelect" class="select-control" aria-label="Urutkan produk">
+                <option value="relevant">Paling Sesuai</option>
+                <option value="popular">Terlaris</option>
+                <option value="price-asc">Harga Terendah</option>
+                <option value="price-desc">Harga Tertinggi</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="products-grid" id="catalogProductsGrid"></div>
+
+          <div class="empty-state" id="catalogEmptyState" hidden>
+            <div class="empty-icon" aria-hidden="true">
+              <svg class="icon icon-lg" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="8"/>
+                <path d="m21 21-4.3-4.3"/>
+              </svg>
+            </div>
+            <h3>Produk Tidak Ditemukan</h3>
+            <p>Coba kata kunci lain atau atur ulang filter kategori untuk menampilkan seluruh katalog.</p>
+            <button type="button" class="btn btn-primary" id="resetCatalogBtn">Atur Ulang Filter</button>
+          </div>
+        </section>
+
+        <!-- TAMPILAN 3: DETAIL PRODUK (#detail) -->
+        <section id="view-detail" class="buyer-view" hidden>
+          <div class="detail-top-nav">
+            <button type="button" class="page-back-btn" data-go-back="katalog" aria-label="Kembali">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m12 19-7-7 7-7"/>
+                <path d="M19 12H5"/>
+              </svg>
+            </button>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="#beranda" data-go="beranda">Beranda</a>
+              <span aria-hidden="true">/</span>
+              <a href="#katalog" data-go="katalog">Katalog</a>
+              <span aria-hidden="true">/</span>
+              <a href="#katalog" id="detailBreadcrumbCategory">Kategori</a>
+              <span aria-hidden="true">/</span>
+              <span class="breadcrumb-current" id="detailBreadcrumbName">Detail Produk</span>
+            </nav>
+          </div>
+
+          <div id="detailContent"></div>
+
+          <div class="mp-section">
+            <div class="mp-section-head">
+              <h2 class="mp-section-title">Produk Serupa Lainnya</h2>
+              <button type="button" class="link-red" data-go="katalog">Lihat Semua</button>
+            </div>
+            <div class="products-grid products-grid-4" id="relatedProductsGrid"></div>
+          </div>
+        </section>
+
+        <!-- TAMPILAN 4: KERANJANG BELANJA (#keranjang) -->
+        <section id="view-keranjang" class="buyer-view" hidden>
+          <div class="page-title-bar">
+            <div class="page-title-lead">
+              <button type="button" class="page-back-btn" data-go-back="katalog" aria-label="Kembali">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m12 19-7-7 7-7"/>
+                  <path d="M19 12H5"/>
+                </svg>
+              </button>
+              <div>
+                <h1>Keranjang Belanja</h1>
+                <p>Sesuaikan jumlah masing-masing barang sebelum melanjutkan ke checkout.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="two-col-layout" id="cartContentWrapper">
+            <div class="surface-card">
+              <div class="panel-head">
+                <h2 class="panel-title">Daftar Belanja (<span class="tabular" id="cartHeaderItemCount">0</span> produk)</h2>
+                <button type="button" class="btn btn-ghost-danger btn-sm" id="btnClearCart">
+                  <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 6h18"/>
+                    <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/>
+                    <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>
+                  </svg>
+                  <span>Kosongkan</span>
+                </button>
+              </div>
+              <div id="cartItemsList"></div>
+            </div>
+
+            <aside class="surface-card summary-sticky" aria-label="Ringkasan belanja">
+              <div class="panel-head">
+                <h2 class="panel-title">Ringkasan Belanja</h2>
+              </div>
+              <div class="summary-row">
+                <span>Total Jumlah Barang</span>
+                <strong id="cartSummaryCount">0 item</strong>
+              </div>
+              <div class="summary-row">
+                <span>Subtotal Produk</span>
+                <strong id="cartSummarySubtotal">Rp0</strong>
+              </div>
+              <div class="summary-row">
+                <span>Biaya Layanan</span>
+                <strong>Rp0</strong>
+              </div>
+              <div class="summary-total">
+                <span class="summary-total-label">Total Harga</span>
+                <span class="summary-total-val" id="cartSummaryTotal">Rp0</span>
+              </div>
+              <div style="display: flex; flex-direction: column; gap: 8px;">
+                <button type="button" class="btn btn-primary btn-block btn-lg" id="btnToCheckout">Checkout Sekarang</button>
+                <button type="button" class="btn btn-outline btn-block" data-go="katalog">Tambah Barang Lain</button>
+              </div>
+            </aside>
+          </div>
+
+          <div class="empty-state" id="cartEmptyState" hidden>
+            <div class="empty-icon" aria-hidden="true">
+              <svg class="icon icon-lg" viewBox="0 0 24 24">
+                <circle cx="8" cy="21" r="1"/>
+                <circle cx="19" cy="21" r="1"/>
+                <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+              </svg>
+            </div>
+            <h3>Keranjang Belanja Masih Kosong</h3>
+            <p>Mulai pilih buku tulis, alat tulis, atau perlengkapan ujian di katalog untuk berbelanja.</p>
+            <button type="button" class="btn btn-primary" data-go="katalog">Mulai Belanja</button>
+          </div>
+        </section>
+
+        <!-- TAMPILAN 5: CHECKOUT (#pemesanan) -->
+        <section id="view-pemesanan" class="buyer-view" hidden>
+          <div class="page-title-bar">
+            <div class="page-title-lead">
+              <button type="button" class="page-back-btn" data-go-back="keranjang" aria-label="Kembali">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m12 19-7-7 7-7"/>
+                  <path d="M19 12H5"/>
+                </svg>
+              </button>
+              <div>
+                <h1>Checkout Pesanan</h1>
+                <p>Pastikan data pemesan, jadwal pengambilan, dan metode pembayaran sudah sesuai.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="two-col-layout" id="checkoutContentWrapper">
+            <div class="surface-card">
+              <div class="panel-head">
+                <h2 class="panel-title">Data Pemesan, Pengambilan &amp; Pembayaran</h2>
+              </div>
+
+              <div class="notice-box notice-danger" id="checkoutAlert" role="alert" hidden>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true" style="margin-top: 1px;">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="12" x2="12" y1="8" y2="12"/>
+                  <line x1="12" x2="12.01" y1="16" y2="16"/>
+                </svg>
+                <span id="checkoutAlertText">Mohon lengkapi kolom wajib sebelum membuat pesanan.</span>
+              </div>
+
+              <form id="checkoutForm" novalidate>
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="inputNama" class="form-label">Nama Pemesan <span class="req">*</span></label>
+                    <input type="text" id="inputNama" class="form-control" placeholder="Masukkan nama pemesan" maxlength="60" autocomplete="off">
+                    <span class="field-error" id="errorNama">Nama pemesan wajib diisi minimal 3 karakter.</span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="inputKelas" class="form-label">Kelas <span class="req">*</span></label>
+                    <select id="inputKelas" class="form-control">
+                      <option value="">Pilih kelas...</option>
+                      <option value="X-1">X-1</option>
+                      <option value="X-2">X-2</option>
+                      <option value="X-3">X-3</option>
+                      <option value="XI-1">XI-1</option>
+                      <option value="XI-2">XI-2</option>
+                      <option value="XI-3">XI-3</option>
+                      <option value="XII-1">XII-1</option>
+                      <option value="XII-2">XII-2</option>
+                      <option value="XII-3">XII-3</option>
+                    </select>
+                    <span class="field-error" id="errorKelas">Silakan pilih kelas terlebih dahulu.</span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <span class="form-label">Jadwal Pengambilan di Koperasi <span class="req">*</span></span>
+                  <div class="pickup-grid" role="radiogroup" aria-label="Jadwal pengambilan">
+                    <label class="pickup-opt">
+                      <input type="radio" name="pickupSlot" value="Istirahat Pertama (09.45 WITA)" checked>
+                      <span class="pickup-box">
+                        <span class="pickup-title">Istirahat 1</span>
+                        <span class="pickup-time">09.45 WITA</span>
+                      </span>
+                    </label>
+                    <label class="pickup-opt">
+                      <input type="radio" name="pickupSlot" value="Istirahat Kedua (11.45 WITA)">
+                      <span class="pickup-box">
+                        <span class="pickup-title">Istirahat 2</span>
+                        <span class="pickup-time">11.45 WITA</span>
+                      </span>
+                    </label>
+                    <label class="pickup-opt">
+                      <input type="radio" name="pickupSlot" value="Pulang Sekolah (13.00 WITA)">
+                      <span class="pickup-box">
+                        <span class="pickup-title">Pulang Sekolah</span>
+                        <span class="pickup-time">13.00 WITA</span>
+                      </span>
+                    </label>
+                  </div>
+                </div>
+
+                <!-- Metode Pembayaran -->
+                <div class="form-group" id="paymentMethodGroup">
+                  <span class="form-label">Metode Pembayaran <span class="req">*</span></span>
+                  <div class="payment-method-grid" role="radiogroup" aria-label="Metode pembayaran">
+                    <label class="payment-opt">
+                      <input type="radio" name="paymentMethod" value="tunai" checked>
+                      <span class="payment-card">
+                        <span class="payment-card-icon" aria-hidden="true">
+                          <svg class="icon icon-sm" viewBox="0 0 24 24">
+                            <rect width="20" height="12" x="2" y="6" rx="2"/>
+                            <circle cx="12" cy="12" r="2"/>
+                            <path d="M6 12h.01M18 12h.01"/>
+                          </svg>
+                        </span>
+                        <span class="payment-card-text">
+                          <span class="payment-card-title">Tunai (Cash)</span>
+                          <span class="payment-card-sub">Bayar langsung di koperasi saat pengambilan</span>
+                        </span>
+                        <span class="payment-radio-dot" aria-hidden="true"></span>
+                      </span>
+                    </label>
+
+                    <label class="payment-opt">
+                      <input type="radio" name="paymentMethod" value="qris">
+                      <span class="payment-card">
+                        <span class="payment-card-icon" aria-hidden="true">
+                          <svg class="icon icon-sm" viewBox="0 0 24 24">
+                            <rect width="5" height="5" x="3" y="3" rx="1"/>
+                            <rect width="5" height="5" x="16" y="3" rx="1"/>
+                            <rect width="5" height="5" x="3" y="16" rx="1"/>
+                            <path d="M21 16h-3a2 2 0 0 0-2 2v3"/>
+                            <path d="M21 21v.01"/>
+                            <path d="M12 7v3a2 2 0 0 1-2 2H7"/>
+                            <path d="M3 12h.01"/>
+                            <path d="M12 3h.01"/>
+                            <path d="M12 16v.01"/>
+                            <path d="M16 12h1"/>
+                            <path d="M21 12v.01"/>
+                            <path d="M12 21v-1"/>
+                          </svg>
+                        </span>
+                        <span class="payment-card-text">
+                          <span class="payment-card-title">QRIS</span>
+                          <span class="payment-card-sub">Scan QR via semua e-wallet &amp; mobile banking</span>
+                        </span>
+                        <span class="payment-radio-dot" aria-hidden="true"></span>
+                      </span>
+                    </label>
+
+                    <label class="payment-opt">
+                      <input type="radio" name="paymentMethod" value="ewallet">
+                      <span class="payment-card">
+                        <span class="payment-card-icon" aria-hidden="true">
+                          <svg class="icon icon-sm" viewBox="0 0 24 24">
+                            <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/>
+                            <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/>
+                          </svg>
+                        </span>
+                        <span class="payment-card-text">
+                          <span class="payment-card-title">E-Wallet</span>
+                          <span class="payment-card-sub">DANA, GoPay, OVO, atau ShopeePay</span>
+                        </span>
+                        <span class="payment-radio-dot" aria-hidden="true"></span>
+                      </span>
+                    </label>
+
+                    <label class="payment-opt">
+                      <input type="radio" name="paymentMethod" value="transfer">
+                      <span class="payment-card">
+                        <span class="payment-card-icon" aria-hidden="true">
+                          <svg class="icon icon-sm" viewBox="0 0 24 24">
+                            <line x1="3" x2="21" y1="22" y2="22"/>
+                            <line x1="6" x2="6" y1="18" y2="11"/>
+                            <line x1="10" x2="10" y1="18" y2="11"/>
+                            <line x1="14" x2="14" y1="18" y2="11"/>
+                            <line x1="18" x2="18" y1="18" y2="11"/>
+                            <polygon points="12 2 20 7 4 7"/>
+                          </svg>
+                        </span>
+                        <span class="payment-card-text">
+                          <span class="payment-card-title">Transfer Bank</span>
+                          <span class="payment-card-sub">BRI, BNI, atau Bank SulutGo</span>
+                        </span>
+                        <span class="payment-radio-dot" aria-hidden="true"></span>
+                      </span>
+                    </label>
+                  </div>
+
+                  <!-- Panel Info / Sub-Pilihan Dinamis -->
+                  <div class="payment-detail-panel" id="paymentDetailPanel"></div>
+                  <span class="field-error" id="errorPayment">Silakan pilih metode dan tujuan pembayaran terlebih dahulu.</span>
+                </div>
+
+                <div class="form-group">
+                  <div class="form-label-row">
+                    <label for="inputCatatan" class="form-label">Catatan Pengambilan (Opsional)</label>
+                    <span class="tabular" style="font-size: 11.5px; color: var(--ink-muted);" id="catatanCounter">0 / 150</span>
+                  </div>
+                  <textarea id="inputCatatan" class="form-control" rows="3" maxlength="150" placeholder="Tulis catatan tambahan untuk pengurus koperasi (opsional)"></textarea>
+                </div>
+
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                  <button type="submit" class="btn btn-primary btn-lg">Buat Pesanan</button>
+                  <button type="button" class="btn btn-outline btn-lg" data-go="keranjang">Kembali ke Keranjang</button>
+                </div>
+              </form>
+            </div>
+
+            <aside class="surface-card summary-sticky" aria-label="Ringkasan pesanan">
+              <div class="panel-head">
+                <h2 class="panel-title">Ringkasan Barang</h2>
+                <button type="button" class="link-red" data-go="keranjang">Ubah</button>
+              </div>
+              <ul class="mini-order-list" id="checkoutMiniList"></ul>
+              <div class="summary-row">
+                <span>Total Item</span>
+                <strong id="checkoutSummaryCount">0 item</strong>
+              </div>
+              <div class="summary-row">
+                <span>Metode Pembayaran</span>
+                <strong id="checkoutSummaryPayment" style="text-align: right;">Tunai (Cash)</strong>
+              </div>
+              <div class="summary-row">
+                <span>Biaya Layanan</span>
+                <strong>Rp0</strong>
+              </div>
+              <div class="summary-total" style="margin-bottom: 0;">
+                <span class="summary-total-label">Total Pembayaran</span>
+                <span class="summary-total-val" id="checkoutSummaryTotal">Rp0</span>
+              </div>
+            </aside>
+          </div>
+
+          <div class="empty-state" id="checkoutEmptyState" hidden>
+            <h3>Belum Ada Barang untuk Di-checkout</h3>
+            <p>Keranjang belanja Anda sedang kosong. Tambahkan produk dari katalog terlebih dahulu.</p>
+            <button type="button" class="btn btn-primary" data-go="katalog">Buka Katalog</button>
+          </div>
+        </section>
+
+        <!-- TAMPILAN 6: STRUK KONFIRMASI (#konfirmasi) -->
+        <section id="view-konfirmasi" class="buyer-view" hidden>
+          <div class="page-title-bar">
+            <div class="page-title-lead">
+              <button type="button" class="page-back-btn" data-go-back="riwayat" aria-label="Kembali">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m12 19-7-7 7-7"/>
+                  <path d="M19 12H5"/>
+                </svg>
+              </button>
+              <div>
+                <h1>Struk Pesanan</h1>
+                <p>Bukti ringkasan pesanan tersimpan di Pesanan Saya dan siap dicetak.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="receipt-wrap" id="confirmContentWrapper">
+            <article class="receipt-card">
+              <div class="receipt-print-head">
+                <strong>SKOOP — E-Koperasi SMA Negeri 1 Siau Barat</strong>
+                <span>Struk Pesanan</span>
+              </div>
+
+              <div class="receipt-header">
+                <div class="receipt-status-lead">
+                  <div class="receipt-check-circle" aria-hidden="true">
+                    <svg class="icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <div>
+                    <h2 style="font-size: 18px; font-weight: 700;">Pesanan Berhasil Dibuat</h2>
+                    <p style="font-size: 13px; color: var(--ink-muted);">Pesanan telah tercatat di Koperasi SMA Negeri 1 Siau Barat.</p>
+                  </div>
+                </div>
+                <div id="confirmOrderStatusBadge"></div>
+              </div>
+
+              <div class="receipt-ref-row">
+                <div>
+                  <div style="font-size: 11px; color: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.05em;">Nomor Pesanan</div>
+                  <div class="receipt-ref-code order-code" id="confirmOrderNumber">SKP-2026-0000</div>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" id="btnCopyOrderNumber">
+                  <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                  </svg>
+                  <span>Salin Nomor</span>
+                </button>
+              </div>
+
+              <dl class="receipt-meta-grid">
+                <div>
+                  <dt>Nama Pemesan</dt>
+                  <dd id="confirmOrderName">-</dd>
+                </div>
+                <div>
+                  <dt>Kelas</dt>
+                  <dd id="confirmOrderClass">-</dd>
+                </div>
+                <div>
+                  <dt>Jadwal Pengambilan</dt>
+                  <dd id="confirmOrderPickup">-</dd>
+                </div>
+                <div>
+                  <dt>Waktu Pesanan</dt>
+                  <dd class="tabular" id="confirmOrderDate">-</dd>
+                </div>
+                <div>
+                  <dt>Metode Pembayaran</dt>
+                  <dd id="confirmOrderPaymentMethod">-</dd>
+                </div>
+                <div>
+                  <dt>Status Pembayaran</dt>
+                  <dd id="confirmOrderPaymentStatus">-</dd>
+                </div>
+                <div class="receipt-meta-full">
+                  <dt>Catatan</dt>
+                  <dd id="confirmOrderNote">-</dd>
+                </div>
+              </dl>
+
+              <!-- Panel Instruksi Pembayaran (Tunai / QRIS / E-Wallet / Transfer Bank) -->
+              <div id="confirmPaymentSection" class="confirm-payment-section"></div>
+
+              <div class="receipt-table-wrap">
+                <table class="receipt-table">
+                  <thead>
+                    <tr>
+                      <th>Produk</th>
+                      <th class="text-right">Qty</th>
+                      <th class="text-right">Harga</th>
+                      <th class="text-right">Subtotal</th>
+                    </tr>
+                  </thead>
+                  <tbody id="confirmTableBody"></tbody>
+                </table>
+              </div>
+
+              <div class="receipt-total-box">
+                <div class="summary-row">
+                  <span>Total Item</span>
+                  <strong id="confirmTotalItems">0 item</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Biaya Layanan</span>
+                  <strong>Rp0</strong>
+                </div>
+                <div class="receipt-grand">
+                  <span>Total Pembayaran</span>
+                  <span class="price-val" id="confirmTotalAmount">Rp0</span>
+                </div>
+              </div>
+
+              <div class="receipt-actions">
+                <button type="button" class="btn btn-primary" id="btnPrintOrder">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <polyline points="6 9 6 2 18 2 18 9"/>
+                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                    <rect width="12" height="8" x="6" y="14"/>
+                  </svg>
+                  <span>Cetak Struk</span>
+                </button>
+                <button type="button" class="btn btn-outline-red" data-go="riwayat">Lihat Pesanan Saya</button>
+                <button type="button" class="btn btn-outline" data-go="katalog">Belanja Lagi</button>
+              </div>
+
+              <div class="receipt-print-foot">
+                SKOOP — E-Koperasi SMA Negeri 1 Siau Barat · Terima kasih telah berbelanja di koperasi sekolah
+              </div>
+            </article>
+          </div>
+
+          <div class="empty-state" id="confirmEmptyState" hidden>
+            <h3>Belum Ada Struk Pesanan</h3>
+            <p>Buat pesanan terlebih dahulu melalui keranjang belanja untuk melihat struk digital.</p>
+            <button type="button" class="btn btn-primary" data-go="katalog">Buka Katalog</button>
+          </div>
+        </section>
+
+        <!-- TAMPILAN 7: PESANAN SAYA (#riwayat) -->
+        <section id="view-riwayat" class="buyer-view" hidden>
+          <div class="page-title-bar">
+            <div class="page-title-lead">
+              <button type="button" class="page-back-btn" data-go-back="beranda" aria-label="Kembali">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m12 19-7-7 7-7"/>
+                  <path d="M19 12H5"/>
+                </svg>
+              </button>
+              <div>
+                <h1>Pesanan Saya</h1>
+                <p>Pantau status pesanan dan pembayaran Anda di SKOOP SMA Negeri 1 Siau Barat.</p>
+              </div>
+            </div>
+            <span class="catalog-result-text" id="historyCountMeta">0 pesanan</span>
+          </div>
+
+          <div class="catalog-bar" id="historyToolbar" hidden>
+            <div class="filter-chips" id="historyStatusFilter" role="group" aria-label="Filter status pesanan"></div>
+          </div>
+
+          <div class="history-list" id="historyOrdersList"></div>
+
+          <div class="empty-state" id="historyEmptyState" hidden>
+            <div class="empty-icon" aria-hidden="true">
+              <svg class="icon icon-lg" viewBox="0 0 24 24">
+                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+                <rect width="8" height="4" x="8" y="2" rx="1" ry="1"/>
+              </svg>
+            </div>
+            <h3 id="historyEmptyTitle">Belum Ada Pesanan</h3>
+            <p id="historyEmptyDesc">Anda belum memiliki riwayat pesanan. Mulai belanja perlengkapan sekolah di katalog.</p>
+            <button type="button" class="btn btn-primary" data-go="katalog">Mulai Belanja</button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© 2026 SKOOP — E-Koperasi SMA Negeri 1 Siau Barat</div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation Bar (< 768px) -->
+    <nav class="mobile-bottom-nav" aria-label="Navigasi bawah mobile">
+      <button type="button" class="bottom-nav-item active" data-bnav="beranda" data-go="beranda">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+          <polyline points="9 22 9 12 15 12 15 22"/>
+        </svg>
+        <span>Beranda</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-bnav="katalog" data-go="katalog">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <rect width="7" height="7" x="3" y="3" rx="1"/>
+          <rect width="7" height="7" x="14" y="3" rx="1"/>
+          <rect width="7" height="7" x="14" y="14" rx="1"/>
+          <rect width="7" height="7" x="3" y="14" rx="1"/>
+        </svg>
+        <span>Katalog</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-bnav="keranjang" data-go="keranjang">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="8" cy="21" r="1"/>
+          <circle cx="19" cy="21" r="1"/>
+          <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+        </svg>
+        <span>Keranjang</span>
+        <span class="bottom-nav-badge" id="mobileCartBadge" hidden>0</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-bnav="riwayat" data-go="riwayat">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+          <rect width="8" height="4" x="8" y="2" rx="1" ry="1"/>
+        </svg>
+        <span>Pesanan</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-action="logout">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+          <polyline points="16 17 21 12 16 7"/>
+          <line x1="21" x2="9" y1="12" y2="12"/>
+        </svg>
+        <span>Keluar</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ==================================================================
+       SHELL DASHBOARD PENJUAL / ADMIN (#adminAppShell — KHUSUS ROLE ADMIN)
+       ================================================================== -->
+  <div id="adminAppShell" class="app-shell" hidden>
+    <header class="seller-header">
+      <div class="seller-header-inner">
+        <div class="seller-brand">
+          <svg class="skoop-mini-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M17 15 C17 9 20 6 24 6 C28 6 31 9 31 15" stroke="#C4161C" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M11 14 H37 C39 14 40 15 40.5 17 L43 38 C43.4 41 41 43 38 43 H10 C7 43 4.6 41 5 38 L7.5 17 C8 15 9 14 11 14 Z" fill="#C4161C"/>
+            <path d="M14 23 C18 22 21 23 24 26 V36 C21 34 18 33 14 34 Z" fill="#FFFFFF"/>
+            <path d="M34 23 C30 22 27 23 24 26 V36 C27 34 30 33 34 34 Z" fill="#FFFFFF"/>
+            <path d="M8 31 C4 35 6 39 15 37 C25 35 35 27 42 23" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M8 31 C4 35 6 39 15 37 C25 35 35 27 42 23" stroke="#C4161C" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+          <div class="mp-brand-text">
+            <span class="mp-brand-wordmark">SKOOP</span>
+            <span class="mp-brand-sub">Seller Centre • SMA Negeri 1 Siau Barat</span>
+          </div>
+        </div>
+
+        <div class="seller-header-right">
+          <div class="account-menu" id="adminAccountMenu">
+            <button
+              type="button"
+              class="account-menu-trigger"
+              id="adminAccountTrigger"
+              data-toggle-dropdown="adminAccountDropdown"
+              aria-haspopup="menu"
+              aria-expanded="false"
+              aria-label="Menu akun admin"
+            >
+              <span class="account-avatar" id="sellerAdminAvatar" aria-hidden="true">RS</span>
+              <span class="account-meta">
+                <span class="account-name" id="sellerAdminName">Rina Salindeho</span>
+                <span class="account-sub" id="sellerAdminRole">Admin Koperasi</span>
+              </span>
+              <span class="account-more-icon" aria-hidden="true">
+                <svg class="icon icon-sm" viewBox="0 0 24 24">
+                  <circle cx="12" cy="5" r="1.2" fill="currentColor" stroke="none"/>
+                  <circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/>
+                  <circle cx="12" cy="19" r="1.2" fill="currentColor" stroke="none"/>
+                </svg>
+              </span>
+            </button>
+
+            <div class="account-dropdown" id="adminAccountDropdown" role="menu" hidden>
+              <div class="account-dd-card">
+                <span class="account-avatar account-avatar-md" id="adminDdAvatar" aria-hidden="true">RS</span>
+                <div class="account-dd-info">
+                  <div class="account-dd-name" id="adminDdName">Rina Salindeho</div>
+                  <span class="account-dd-badge" id="adminDdBadge">Admin Koperasi</span>
+                  <div class="account-dd-email" id="adminDdEmail">admin@sman1siaubarat.sch.id</div>
+                </div>
+              </div>
+              <div class="account-dd-list">
+                <button type="button" class="account-dd-item" role="menuitem" data-open-profile="admin">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+                    <circle cx="12" cy="7" r="4"/>
+                  </svg>
+                  <span>Profil Admin &amp; Toko</span>
+                </button>
+                <button type="button" class="account-dd-item" role="menuitem" data-admin-tab="overview">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect width="7" height="9" x="3" y="3" rx="1"/>
+                    <rect width="7" height="5" x="14" y="3" rx="1"/>
+                    <rect width="7" height="9" x="14" y="12" rx="1"/>
+                    <rect width="7" height="5" x="3" y="16" rx="1"/>
+                  </svg>
+                  <span>Ringkasan Toko</span>
+                </button>
+                <div class="account-dd-sep" role="separator"></div>
+                <button type="button" class="account-dd-item account-dd-danger" role="menuitem" data-action="logout">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+                    <polyline points="16 17 21 12 16 7"/>
+                    <line x1="21" x2="9" y1="12" y2="12"/>
+                  </svg>
+                  <span>Keluar</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="seller-workspace">
+      <aside class="admin-sidebar" aria-label="Menu Pengurus Koperasi SMA Negeri 1 Siau Barat">
+        <ul class="admin-nav-list" role="tablist">
+          <li>
+            <button type="button" class="admin-nav-btn active" data-admin-tab="overview" role="tab" aria-selected="true">
+              <span class="admin-nav-left">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect width="7" height="9" x="3" y="3" rx="1"/>
+                  <rect width="7" height="5" x="14" y="3" rx="1"/>
+                  <rect width="7" height="9" x="14" y="12" rx="1"/>
+                  <rect width="7" height="5" x="3" y="16" rx="1"/>
+                </svg>
+                <span>Ringkasan</span>
+              </span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="admin-nav-btn" data-admin-tab="products" role="tab" aria-selected="false">
+              <span class="admin-nav-left">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m7.5 4.27 9 5.15"/>
+                  <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/>
+                  <path d="m3.3 7 8.7 5 8.7-5"/>
+                  <path d="M12 22V12"/>
+                </svg>
+                <span>Manajemen Produk</span>
+              </span>
+              <span class="admin-nav-count" id="adminTabProductCount">16</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="admin-nav-btn" data-admin-tab="orders" role="tab" aria-selected="false">
+              <span class="admin-nav-left">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" x2="8" y1="13" y2="13"/>
+                  <line x1="16" x2="8" y1="17" y2="17"/>
+                </svg>
+                <span>Pesanan Masuk</span>
+              </span>
+              <span class="admin-nav-count" id="adminTabOrderCount">0</span>
+            </button>
+          </li>
+        </ul>
+      </aside>
+
+      <div class="seller-content-col">
+        <main class="seller-main">
+          <div class="admin-main">
+            <!-- SUB-MODUL 1: RINGKASAN -->
+            <div id="admin-panel-overview" class="admin-tab-panel">
+              <div class="page-title-bar">
+                <div>
+                  <h1>Ringkasan Toko</h1>
+                  <p>Pantau stok barang dan pesanan koperasi hari ini.</p>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm" id="btnOverviewAddProduct">
+                  <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                  <span>Tambah Produk</span>
+                </button>
+              </div>
+
+              <div class="kpi-grid" style="margin-bottom: 16px;">
+                <div class="kpi-card">
+                  <div class="kpi-top">
+                    <span class="kpi-label">Total Produk</span>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="m7.5 4.27 9 5.15"/>
+                      <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/>
+                    </svg>
+                  </div>
+                  <div class="kpi-value" id="kpiTotalProducts">16</div>
+                  <div class="kpi-sub" id="kpiCategoryCountSub">6 kategori aktif</div>
+                </div>
+
+                <div class="kpi-card">
+                  <div class="kpi-top">
+                    <span class="kpi-label">Total Pesanan</span>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                      <polyline points="14 2 14 8 20 8"/>
+                    </svg>
+                  </div>
+                  <div class="kpi-value" id="kpiTotalOrders">0</div>
+                  <div class="kpi-sub" id="kpiPendingOrdersSub">0 menunggu diproses</div>
+                </div>
+
+                <div class="kpi-card">
+                  <div class="kpi-top">
+                    <span class="kpi-label">Total Pendapatan</span>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/>
+                      <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/>
+                    </svg>
+                  </div>
+                  <div class="kpi-value" id="kpiTotalRevenue">Rp0</div>
+                  <div class="kpi-sub" id="kpiPaidOrdersSub">0 pesanan lunas</div>
+                </div>
+
+                <div class="kpi-card" id="kpiLowStockCard">
+                  <div class="kpi-top">
+                    <span class="kpi-label">Stok Menipis</span>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/>
+                      <path d="M12 9v4"/>
+                      <path d="M12 17h.01"/>
+                    </svg>
+                  </div>
+                  <div class="kpi-value" id="kpiLowStock">2</div>
+                  <div class="kpi-sub">Stok di bawah 10</div>
+                </div>
+              </div>
+
+              <div class="admin-overview-grid">
+                <div class="surface-card">
+                  <div class="panel-head">
+                    <h2 class="panel-title">5 Pesanan Terbaru</h2>
+                    <button type="button" class="link-red" data-admin-tab="orders">Kelola Semua</button>
+                  </div>
+                  <div id="adminRecentOrdersList"></div>
+                </div>
+
+                <div class="surface-card">
+                  <div class="panel-head">
+                    <h2 class="panel-title">Produk Perlu Restok</h2>
+                    <button type="button" class="link-red" data-admin-tab="products">Semua Produk</button>
+                  </div>
+                  <div id="adminLowStockList"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SUB-MODUL 2: MANAJEMEN PRODUK -->
+            <div id="admin-panel-products" class="admin-tab-panel" hidden>
+              <div class="page-title-bar">
+                <div>
+                  <h1>Manajemen Produk</h1>
+                  <p>Kelola daftar barang, harga, dan ketersediaan stok koperasi.</p>
+                </div>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                  <button type="button" class="btn btn-outline btn-sm" id="btnAdminResetProducts">
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                      <path d="M3 3v5h5"/>
+                    </svg>
+                    <span>Reset ke 16 Data Default</span>
+                  </button>
+                  <button type="button" class="btn btn-primary btn-sm" id="btnAdminAddProduct">
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                    <span>Tambah Produk</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="admin-toolbar" style="margin-bottom: 14px;">
+                <div class="admin-search-wrap">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"/>
+                    <path d="m21 21-4.3-4.3"/>
+                  </svg>
+                  <input type="search" id="adminProductSearch" class="admin-search-input" placeholder="Cari nama produk atau SKU...">
+                </div>
+                <select id="adminProductCategoryFilter" class="select-control" aria-label="Filter kategori produk">
+                  <option value="Semua">Semua Kategori</option>
+                </select>
+              </div>
+
+              <div class="table-scroll-wrap" id="adminProductsTableWrap">
+                <table class="admin-table">
+                  <thead>
+                    <tr>
+                      <th>Produk</th>
+                      <th>SKU</th>
+                      <th>Kategori</th>
+                      <th class="text-right">Harga</th>
+                      <th class="text-right">Stok</th>
+                      <th class="text-right">Terjual</th>
+                      <th class="text-right">Aksi</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminProductsTableBody"></tbody>
+                </table>
+              </div>
+
+              <div class="empty-state" id="adminProductsEmpty" hidden style="margin-top: 14px;">
+                <h3>Produk Tidak Ditemukan</h3>
+                <p>Sesuaikan kata kunci pencarian atau kategori filter.</p>
+              </div>
+            </div>
+
+            <!-- SUB-MODUL 3: PESANAN MASUK -->
+            <div id="admin-panel-orders" class="admin-tab-panel" hidden>
+              <div class="page-title-bar">
+                <div>
+                  <h1>Pesanan Masuk</h1>
+                  <p>Perbarui status pesanan agar langsung tampil di halaman Pesanan Saya sisi Pembeli.</p>
+                </div>
+                <span class="catalog-result-text" id="adminOrdersCountMeta">0 pesanan</span>
+              </div>
+
+              <div class="catalog-bar">
+                <div class="filter-chips" id="adminOrderStatusFilter" role="group" aria-label="Filter status pesanan"></div>
+              </div>
+
+              <div class="table-scroll-wrap" id="adminOrdersTableWrap">
+                <table class="admin-table">
+                  <thead>
+                    <tr>
+                      <th>No. Pesanan</th>
+                      <th>Pemesan</th>
+                      <th>Waktu &amp; Ambil</th>
+                      <th>Ringkasan Item</th>
+                      <th>Pembayaran</th>
+                      <th class="text-right">Total Bayar</th>
+                      <th>Status Pesanan</th>
+                      <th class="text-right">Aksi</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminOrdersTableBody"></tbody>
+                </table>
+              </div>
+
+              <div class="empty-state" id="adminOrdersEmpty" hidden style="margin-top: 14px;">
+                <h3 id="adminOrdersEmptyTitle">Belum Ada Pesanan Masuk</h3>
+                <p id="adminOrdersEmptyDesc">Pesanan yang dibuat oleh siswa akan langsung muncul di sini.</p>
+              </div>
+            </div>
+          </div>
+        </main>
+
+        <footer class="site-footer">
+          <div class="seller-footer-inner">© 2026 SKOOP — E-Koperasi SMA Negeri 1 Siau Barat</div>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================================================================
+       MODAL 1: DAFTAR AKUN SISWA (TERSIMPAN DI LOCALSTORAGE)
+       ================================================================== -->
+  <div class="modal-backdrop" id="registerModal" role="dialog" aria-modal="true" aria-labelledby="registerModalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <h2 class="modal-title" id="registerModalTitle">Daftar Akun Siswa SKOOP</h2>
+          <p class="modal-sub">Buat akun siswa untuk mulai berbelanja di koperasi sekolah.</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="registerModal" aria-label="Tutup">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+      <form id="registerForm" novalidate>
+        <div class="modal-body">
+          <div class="notice-box notice-danger" id="registerAlert" role="alert" hidden>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true" style="margin-top: 1px;">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="12" x2="12" y1="8" y2="12"/>
+              <line x1="12" x2="12.01" y1="16" y2="16"/>
+            </svg>
+            <span id="registerAlertText">Mohon lengkapi seluruh data pendaftaran dengan benar.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="regNama" class="form-label">Nama Lengkap <span class="req">*</span></label>
+            <input type="text" id="regNama" class="form-control" placeholder="Masukkan nama lengkap" maxlength="60" autocomplete="name">
+            <span class="field-error" id="errRegNama">Nama lengkap minimal 3 karakter.</span>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="regKelas" class="form-label">Kelas <span class="req">*</span></label>
+              <select id="regKelas" class="form-control">
+                <option value="">Pilih kelas...</option>
+                <option value="X-1">X-1</option>
+                <option value="X-2">X-2</option>
+                <option value="X-3">X-3</option>
+                <option value="XI-1">XI-1</option>
+                <option value="XI-2">XI-2</option>
+                <option value="XI-3">XI-3</option>
+                <option value="XII-1">XII-1</option>
+                <option value="XII-2">XII-2</option>
+                <option value="XII-3">XII-3</option>
+              </select>
+              <span class="field-error" id="errRegKelas">Silakan pilih kelas.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="regEmail" class="form-label">Email <span class="req">*</span></label>
+              <input type="email" id="regEmail" class="form-control" placeholder="Masukkan alamat email" maxlength="80" autocomplete="email">
+              <span class="field-error" id="errRegEmail">Masukkan alamat email yang valid.</span>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="regPassword" class="form-label">Password <span class="req">*</span></label>
+            <div class="password-wrap">
+              <input type="password" id="regPassword" class="form-control" placeholder="Minimal 6 karakter" maxlength="40" autocomplete="off">
+              <button type="button" class="password-toggle" data-toggle-pass="regPassword" aria-label="Tampilkan atau sembunyikan kata sandi">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </button>
+            </div>
+            <span class="field-error" id="errRegPassword">Password minimal 6 karakter.</span>
+          </div>
+        </div>
+
+        <div class="modal-foot">
+          <button type="button" class="btn btn-outline" data-close-modal="registerModal">Batal</button>
+          <button type="submit" class="btn btn-primary">Daftar Sekarang</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================================================================
+       MODAL 2: TAMBAH / EDIT PRODUK (ADMIN CRUD)
+       ================================================================== -->
+  <div class="modal-backdrop" id="productFormModal" role="dialog" aria-modal="true" aria-labelledby="productFormTitle" hidden>
+    <div class="modal-dialog modal-dialog-lg">
+      <div class="modal-head">
+        <h2 class="modal-title" id="productFormTitle">Tambah Produk Baru</h2>
+        <button type="button" class="modal-close" data-close-modal="productFormModal" aria-label="Tutup">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+      <form id="productCrudForm" novalidate>
+        <div class="modal-body">
+          <input type="hidden" id="prodEditId" value="">
+
+          <div class="notice-box notice-danger" id="productFormAlert" role="alert" hidden>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true" style="margin-top: 1px;">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="12" x2="12" y1="8" y2="12"/>
+              <line x1="12" x2="12.01" y1="16" y2="16"/>
+            </svg>
+            <span>Mohon periksa kolom yang tidak valid sebelum menyimpan produk.</span>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="prodInputName" class="form-label">Nama Produk <span class="req">*</span></label>
+              <input type="text" id="prodInputName" class="form-control" placeholder="Masukkan nama produk" maxlength="80">
+              <span class="field-error" id="errProdName">Nama produk minimal 3 karakter.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="prodInputCategory" class="form-label">Kategori <span class="req">*</span></label>
+              <select id="prodInputCategory" class="form-control"></select>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="prodInputPrice" class="form-label">Harga (Rp) <span class="req">*</span></label>
+              <input type="number" id="prodInputPrice" class="form-control tabular" min="100" step="100" placeholder="0">
+              <span class="field-error" id="errProdPrice">Harga harus angka positif minimal Rp100.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="prodInputStock" class="form-label">Stok <span class="req">*</span></label>
+              <input type="number" id="prodInputStock" class="form-control tabular" min="0" step="1" placeholder="0">
+              <span class="field-error" id="errProdStock">Stok tidak boleh kosong atau negatif.</span>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="prodInputUnit" class="form-label">Satuan <span class="req">*</span></label>
+              <select id="prodInputUnit" class="form-control">
+                <option value="pcs">pcs</option>
+                <option value="pak">pak</option>
+                <option value="buah">buah</option>
+                <option value="lembar">lembar</option>
+                <option value="pasang">pasang</option>
+                <option value="stel">stel</option>
+              </select>
+              <span class="field-error" id="errProdUnit">Satuan wajib dipilih.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="prodInputImage" class="form-label">Gambar Produk</label>
+              <div class="image-select-row">
+                <div class="image-select-thumb">
+                  <img id="prodPreviewImg" src="" alt="Gambar produk">
+                </div>
+                <select id="prodInputImage" class="form-control"></select>
+              </div>
+              <div class="image-upload-row">
+                <input type="file" id="prodInputFile" accept="image/*" hidden>
+                <label for="prodInputFile" class="btn btn-outline btn-sm image-upload-btn">
+                  <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="17 8 12 3 7 8"/>
+                    <line x1="12" x2="12" y1="3" y2="15"/>
+                  </svg>
+                  <span>Upload Foto dari Perangkat</span>
+                </label>
+                <span class="image-upload-status" id="prodUploadStatus" hidden></span>
+                <button type="button" class="link-red" id="btnClearUploadedPhoto" style="font-size: 12px;" hidden>Gunakan Foto Katalog</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="prodInputDesc" class="form-label">Deskripsi <span class="req">*</span></label>
+            <textarea id="prodInputDesc" class="form-control" rows="3" maxlength="240" placeholder="Tulis keterangan singkat produk"></textarea>
+            <span class="field-error" id="errProdDesc">Deskripsi minimal 8 karakter.</span>
+          </div>
+        </div>
+
+        <div class="modal-foot">
+          <button type="button" class="btn btn-outline" data-close-modal="productFormModal">Batal</button>
+          <button type="submit" class="btn btn-primary" id="btnSaveProduct">Simpan Produk</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================================================================
+       MODAL 3: DETAIL PESANAN MASUK (ADMIN)
+       ================================================================== -->
+  <div class="modal-backdrop" id="orderDetailModal" role="dialog" aria-modal="true" aria-labelledby="orderDetailTitle" hidden>
+    <div class="modal-dialog modal-dialog-lg">
+      <div class="modal-head">
+        <div>
+          <h2 class="modal-title" id="orderDetailTitle">Detail Pesanan</h2>
+          <p class="modal-sub" id="orderDetailSubtitle">Rincian barang dan status pesanan.</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="orderDetailModal" aria-label="Tutup">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="orderDetailBody"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-outline" data-close-modal="orderDetailModal">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================================================================
+       MODAL 4: KONFIRMASI AKSI (HAPUS / RESET)
+       ================================================================== -->
+  <div class="modal-backdrop" id="confirmActionModal" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h2 class="modal-title" id="confirmModalTitle">Konfirmasi Tindakan</h2>
+        <button type="button" class="modal-close" data-close-modal="confirmActionModal" aria-label="Tutup">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p id="confirmModalMessage" style="font-size: 13.5px; color: var(--ink-secondary); line-height: 1.6;"></p>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-outline" data-close-modal="confirmActionModal">Batal</button>
+        <button type="button" class="btn btn-danger" id="btnConfirmModalOk">Ya, Lanjutkan</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================================================================
+       MODAL 5: PROFIL SAYA (PEMBELI / SISWA)
+       ================================================================== -->
+  <div class="modal-backdrop" id="buyerProfileModal" role="dialog" aria-modal="true" aria-labelledby="buyerProfileTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div class="modal-title-lead">
+          <button type="button" class="page-back-btn" data-close-modal="buyerProfileModal" aria-label="Kembali">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m12 19-7-7 7-7"/>
+              <path d="M19 12H5"/>
+            </svg>
+          </button>
+          <h2 class="modal-title" id="buyerProfileTitle">Profil Saya</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="buyerProfileModal" aria-label="Tutup">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+      <form id="buyerProfileForm" novalidate>
+        <div class="modal-body">
+          <div class="profile-modal-card">
+            <span class="account-avatar account-avatar-lg" id="bpCardAvatar" aria-hidden="true">NP</span>
+            <div class="profile-modal-card-info">
+              <div class="profile-modal-card-name" id="bpCardName">Nadia Pratama</div>
+              <span class="account-dd-badge" id="bpCardBadge">Pembeli • Kelas XI-1</span>
+              <div class="profile-modal-card-email" id="bpCardEmail">siswa@sman1siaubarat.sch.id</div>
+            </div>
+          </div>
+
+          <div class="notice-box notice-danger" id="buyerProfileAlert" role="alert" hidden>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true" style="margin-top: 1px;">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="12" x2="12" y1="8" y2="12"/>
+              <line x1="12" x2="12.01" y1="16" y2="16"/>
+            </svg>
+            <span>Mohon periksa kolom profil yang wajib diisi.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="bpInputName" class="form-label">Nama Lengkap <span class="req">*</span></label>
+            <input type="text" id="bpInputName" class="form-control" placeholder="Masukkan nama lengkap" maxlength="60" autocomplete="name">
+            <span class="field-error" id="errBpName">Nama lengkap minimal 3 karakter.</span>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="bpInputKelas" class="form-label">Kelas <span class="req">*</span></label>
+              <select id="bpInputKelas" class="form-control">
+                <option value="X-1">X-1</option>
+                <option value="X-2">X-2</option>
+                <option value="X-3">X-3</option>
+                <option value="XI-1">XI-1</option>
+                <option value="XI-2">XI-2</option>
+                <option value="XI-3">XI-3</option>
+                <option value="XII-1">XII-1</option>
+                <option value="XII-2">XII-2</option>
+                <option value="XII-3">XII-3</option>
+              </select>
+              <span class="field-error" id="errBpKelas">Silakan pilih kelas.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="bpInputPhone" class="form-label">Nomor HP <span style="font-weight: 400; color: var(--ink-muted);">(Opsional)</span></label>
+              <input type="tel" id="bpInputPhone" class="form-control tabular" placeholder="0812-3456-7890" maxlength="24" autocomplete="tel">
+              <span class="field-error" id="errBpPhone">Nomor HP minimal 8 digit angka.</span>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="bpInputEmail" class="form-label">Email</label>
+            <input type="email" id="bpInputEmail" class="form-control form-control-readonly" readonly tabindex="-1">
+          </div>
+        </div>
+
+        <div class="modal-foot">
+          <button type="button" class="btn btn-outline" data-close-modal="buyerProfileModal">Batal</button>
+          <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================================================================
+       MODAL 6: PROFIL ADMIN & TOKO (ADMIN SELLER CENTRE)
+       ================================================================== -->
+  <div class="modal-backdrop" id="adminProfileModal" role="dialog" aria-modal="true" aria-labelledby="adminProfileTitle" hidden>
+    <div class="modal-dialog modal-dialog-lg">
+      <div class="modal-head">
+        <div class="modal-title-lead">
+          <button type="button" class="page-back-btn" data-close-modal="adminProfileModal" aria-label="Kembali">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m12 19-7-7 7-7"/>
+              <path d="M19 12H5"/>
+            </svg>
+          </button>
+          <h2 class="modal-title" id="adminProfileTitle">Profil Admin &amp; Toko</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="adminProfileModal" aria-label="Tutup">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+      <form id="adminProfileForm" novalidate>
+        <div class="modal-body">
+          <div class="profile-modal-card">
+            <span class="account-avatar account-avatar-lg" id="apCardAvatar" aria-hidden="true">RS</span>
+            <div class="profile-modal-card-info">
+              <div class="profile-modal-card-name" id="apCardName">Rina Salindeho</div>
+              <span class="account-dd-badge" id="apCardBadge">Admin Koperasi</span>
+              <div class="profile-modal-card-email" id="apCardEmail">admin@sman1siaubarat.sch.id</div>
+            </div>
+          </div>
+
+          <div class="notice-box notice-danger" id="adminProfileAlert" role="alert" hidden>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true" style="margin-top: 1px;">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="12" x2="12" y1="8" y2="12"/>
+              <line x1="12" x2="12.01" y1="16" y2="16"/>
+            </svg>
+            <span>Mohon lengkapi informasi admin dan koperasi dengan benar.</span>
+          </div>
+
+          <div class="profile-form-section">
+            <h3 class="profile-section-title">Informasi Admin</h3>
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="apInputName" class="form-label">Nama Lengkap Admin <span class="req">*</span></label>
+                <input type="text" id="apInputName" class="form-control" placeholder="Masukkan nama lengkap admin" maxlength="60" autocomplete="name">
+                <span class="field-error" id="errApName">Nama admin minimal 3 karakter.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="apInputJabatan" class="form-label">Jabatan <span class="req">*</span></label>
+                <select id="apInputJabatan" class="form-control">
+                  <option value="Admin Koperasi">Admin Koperasi</option>
+                  <option value="Bendahara Koperasi">Bendahara Koperasi</option>
+                  <option value="Pengurus Koperasi">Pengurus Koperasi</option>
+                </select>
+                <span class="field-error" id="errApJabatan">Silakan pilih jabatan.</span>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="apInputEmail" class="form-label">Email</label>
+              <input type="email" id="apInputEmail" class="form-control form-control-readonly" readonly tabindex="-1">
+            </div>
+          </div>
+
+          <div class="profile-form-section">
+            <h3 class="profile-section-title">Informasi Koperasi</h3>
+            <div class="form-group">
+              <label for="apInputShopName" class="form-label">Nama Koperasi / Toko <span class="req">*</span></label>
+              <input type="text" id="apInputShopName" class="form-control" placeholder="Masukkan nama koperasi" maxlength="80">
+              <span class="field-error" id="errApShopName">Nama koperasi minimal 3 karakter.</span>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="apInputHours" class="form-label">Jam Operasional <span class="req">*</span></label>
+              <input type="text" id="apInputHours" class="form-control" placeholder="Senin–Jumat, 07.30–13.00 WITA" maxlength="80">
+              <span class="field-error" id="errApHours">Jam operasional wajib diisi.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-foot">
+          <button type="button" class="btn btn-outline" data-close-modal="adminProfileModal">Batal</button>
+          <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Wadah Toast Notifikasi -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
